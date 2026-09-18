@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Money Reset</string>
+    <string name="title_activity_main">Money Reset</string>
+    <string name="package_name">com.moneyreset.app</string>
+    <string name="custom_url_scheme">com.moneyreset.app</string>
+</resources>

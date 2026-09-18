@@ -1,0 +1,8 @@
+{
+	"appId": "com.moneyreset.app",
+	"appName": "Money Reset",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}
