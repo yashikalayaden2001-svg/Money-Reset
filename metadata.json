@@ -1,0 +1,6 @@
+{
+  "name": "Money Reset",
+  "description": "Spend with control. Save with purpose. A mobile-first personal finance Progressive Web App.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

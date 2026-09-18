@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E17"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#061224"/>
+    </linearGradient>
+    <linearGradient id="emeraldGradMask" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="whiteGradMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full Bleed Background for Maskable Icon -->
+  <rect width="512" height="512" fill="url(#bgGradMask)"/>
+
+  <!-- Scaled into 80% Safe Zone -->
+  <g transform="translate(256, 256) scale(0.78)">
+    <!-- Outer Reset Arch -->
+    <path d="M -130,0 A 130,130 0 1,1 110,-68" fill="none" stroke="url(#whiteGradMask)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M 76,-108 L 126,-66 L 76,-24" fill="none" stroke="url(#whiteGradMask)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Emerald Core: Center Ascending Balance Notch & Diamond Symbol -->
+    <path d="M 0,90 L 0,-20" stroke="url(#emeraldGradMask)" stroke-width="28" stroke-linecap="round"/>
+    <polygon points="0,-72 32,-32 0,8 -32,-32" fill="url(#emeraldGradMask)"/>
+    <circle cx="0" cy="-32" r="8" fill="#FFFFFF"/>
+    
+    <circle cx="-65" cy="50" r="10" fill="#10B981" opacity="0.9"/>
+    <circle cx="65" cy="50" r="10" fill="#10B981" opacity="0.9"/>
+  </g>
+</svg>
