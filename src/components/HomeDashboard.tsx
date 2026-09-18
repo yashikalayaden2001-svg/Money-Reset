@@ -113,24 +113,24 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
         </div>
 
         {/* 3 Metric Grid: SAFE TO SPEND TODAY | NEXT INCOME | NEXT PAYMENT */}
-        <div className="grid grid-cols-3 gap-2.5 pt-4 border-t border-slate-800/80">
+        <div className="grid grid-cols-3 [grid-template-columns:repeat(3,minmax(0,1fr))] gap-1.5 sm:gap-2.5 pt-4 border-t border-slate-800/80 w-full">
           {/* SAFE TO SPEND TODAY */}
           <div
             id="metric-safe-spend"
-            className={`rounded-2xl p-3 border transition-colors ${
+            className={`rounded-2xl p-2 sm:p-2.5 md:p-3 border transition-colors min-w-0 flex flex-col justify-between h-full ${
               isTodayOverSafe
                 ? 'bg-red-500/15 border-red-500/30'
                 : 'bg-emerald-500/10 border-emerald-500/25'
             }`}
           >
-            <span className="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">
+            <span className="text-[9px] sm:text-[10px] uppercase tracking-wider font-semibold text-slate-400 block whitespace-nowrap leading-tight">
               Safe Today
             </span>
-            <div className="text-base sm:text-lg font-bold text-white mt-0.5">
+            <div className="text-[clamp(0.75rem,2.5vw+0.3rem,1.125rem)] font-bold text-white mt-0.5 whitespace-nowrap leading-tight tracking-tight">
               {formatCurrency(summary.safeDailySpend, profile.currency)}
             </div>
             <span
-              className={`text-[10px] font-medium block mt-0.5 truncate ${
+              className={`text-[9px] sm:text-[10px] font-medium block mt-0.5 whitespace-nowrap leading-tight ${
                 isTodayOverSafe ? 'text-red-400' : 'text-emerald-400'
               }`}
             >
@@ -141,15 +141,15 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
           {/* NEXT INCOME */}
           <div
             id="metric-next-income"
-            className="rounded-2xl p-3 bg-slate-800/50 border border-slate-700/50"
+            className="rounded-2xl p-2 sm:p-2.5 md:p-3 bg-slate-800/50 border border-slate-700/50 min-w-0 flex flex-col justify-between h-full"
           >
-            <span className="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">
+            <span className="text-[9px] sm:text-[10px] uppercase tracking-wider font-semibold text-slate-400 block whitespace-nowrap leading-tight">
               Next Income
             </span>
-            <div className="text-base sm:text-lg font-bold text-white mt-0.5">
-              {summary.nextIncomeDays} <span className="text-xs font-normal text-slate-400">days</span>
+            <div className="text-[clamp(0.75rem,2.5vw+0.3rem,1.125rem)] font-bold text-white mt-0.5 whitespace-nowrap leading-tight tracking-tight">
+              {summary.nextIncomeDays} <span className="text-[10px] sm:text-xs font-normal text-slate-400">days</span>
             </div>
-            <span className="text-[10px] text-slate-400 block mt-0.5 truncate">
+            <span className="text-[9px] sm:text-[10px] text-slate-400 block mt-0.5 whitespace-nowrap leading-tight">
               {summary.nextIncomeDate ? new Date(summary.nextIncomeDate).toLocaleDateString('en-US', { day: 'numeric', month: 'short' }) : 'Scheduled'}
             </span>
           </div>
@@ -157,17 +157,17 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
           {/* NEXT PAYMENT */}
           <div
             id="metric-next-payment"
-            className="rounded-2xl p-3 bg-slate-800/50 border border-slate-700/50"
+            className="rounded-2xl p-2 sm:p-2.5 md:p-3 bg-slate-800/50 border border-slate-700/50 min-w-0 flex flex-col justify-between h-full"
           >
-            <span className="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">
+            <span className="text-[9px] sm:text-[10px] uppercase tracking-wider font-semibold text-slate-400 block whitespace-nowrap leading-tight">
               Next Due
             </span>
-            <div className="text-base sm:text-lg font-bold text-white mt-0.5 truncate">
+            <div className="text-[clamp(0.75rem,2.5vw+0.3rem,1.125rem)] font-bold text-white mt-0.5 whitespace-nowrap leading-tight tracking-tight">
               {summary.nextPaymentAmount > 0
                 ? formatCurrency(summary.nextPaymentAmount, profile.currency)
                 : 'None'}
             </div>
-            <span className="text-[10px] text-slate-400 block mt-0.5 truncate">
+            <span className="text-[9px] sm:text-[10px] text-slate-400 block mt-0.5 whitespace-nowrap leading-tight">
               {summary.nextPaymentDate || 'All set'}
             </span>
           </div>
