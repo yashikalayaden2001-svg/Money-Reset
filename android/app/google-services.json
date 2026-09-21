@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "494271606075",
+    "project_id": "money-reset-e27d1",
+    "storage_bucket": "money-reset-e27d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494271606075:android:1f65122f44d1cb71b39b1e",
+        "android_client_info": {
+          "package_name": "com.moneyreset.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1TZny_3k0cxVwLvPr2B59nH_ARLIBBZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
